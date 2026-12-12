@@ -1,4 +1,4 @@
-﻿$servers = Get-ExchangeServer | select Name
+﻿$servers = Get-ExchangeServer | select-object Name
 
 $ServerStatus = @{}
 
